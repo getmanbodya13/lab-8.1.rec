@@ -1,0 +1,6 @@
+﻿  lab 8.1.rec.cpp
+C:\Users\Admin\Documents\Гетьман Богдан лабораторні\lab 8.1.rec\lab 8.1.rec\lab 8.1.rec.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+      C:\Users\Admin\Documents\Гетьман Богдан лабораторні\lab 8.1.rec\lab 8.1.rec\lab 8.1.rec.cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+  lab 8.1.rec.vcxproj -> C:\Users\Admin\Documents\Гетьман Богдан лабораторні\lab 8.1.rec\ARM64\Debug\lab 8.1.rec.exe
